@@ -13,8 +13,9 @@ Irányelvek:
    *  lehetőleg angol
    *  nem fontos változók, lokális változók egyszerűbb, általánosabb név
    *  globális, többször használt változók precízebbek
+statikus változókra szabály ->
 - ott hozzuk létre a változókat, ahol használjuk, lehetőleg rögtön értékadással
-2. Kommentelés
+2. Kommentelés (az mehet magyarul)
 3. Help/support
 - daniel.alex.tobias@gmail.com
 - neuberger.hajnalka@epito.bme.hu
