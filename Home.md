@@ -16,6 +16,7 @@ Irányelvek:
    *  statikus változókra szabály ->
 - ott hozzuk létre a változókat, ahol használjuk, lehetőleg rögtön értékadással
 2. Kommentelés (az mehet magyarul)
+   
    `//!  Osztaly cime`
 
    `/*!`
