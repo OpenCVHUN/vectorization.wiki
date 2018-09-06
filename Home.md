@@ -20,8 +20,11 @@ Irányelvek:
    `//!  Osztaly cime`
 
    `/*!`
+
    `Osztaly leirasa`
+
    `*/`
+
     `class Foo{`
         `int bar; ///< a "bar" változó leírása.`
         `void function(){`
