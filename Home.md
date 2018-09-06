@@ -1,7 +1,7 @@
 Welcome to the vectorization wiki!
 
 Irányelvek:
-1. Kódolási stílus
+### 1. Kódolási stílus
 - zárójelek: próbáljuk egységesen, egyiptomi :)
 - nevek: variableName, FunctionName, Class 
    *  nem kezdődhet számmal vagy alulvonással
@@ -15,11 +15,12 @@ Irányelvek:
    *  globális, többször használt változók precízebbek
    *  statikus változókra szabály ->
 - ott hozzuk létre a változókat, ahol használjuk, lehetőleg rögtön értékadással
-2. Kommentelés (az mehet magyarul)
+### 2. Kommentelés (az mehet magyarul)
 ```
-//!  Osztaly cime
+//!  Osztály címe
 /*!
-Osztaly leirasa
+Osztály leírása
+Új sor
 */
     class Foo{
        int bar; ///< a "bar" változó leírása.
@@ -29,9 +30,9 @@ Osztaly leirasa
        ///< a "function" függvény leírása új sorba.
     };
 ```
-3. Help/support
+### 3. Help/support
 - daniel.alex.tobias@gmail.com
 - neuberger.hajnalka@epito.bme.hu
-4. Reakcióidő
+### 4. Reakcióidő
 - hetente egyszer lécci
 
