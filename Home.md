@@ -17,6 +17,7 @@ Irányelvek:
 - ott hozzuk létre a változókat, ahol használjuk, lehetőleg rögtön értékadással
 2. Kommentelés (az mehet magyarul)
    `//!  Osztaly cime`
+
    `/*!`
    `Osztaly leirasa`
    `*/`
