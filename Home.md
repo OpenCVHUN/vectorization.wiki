@@ -16,17 +16,17 @@ Irányelvek:
    *  statikus változókra szabály ->
 - ott hozzuk létre a változókat, ahol használjuk, lehetőleg rögtön értékadással
 2. Kommentelés (az mehet magyarul)
-   //!  Osztaly cime
-   /*!
-   Osztaly leirasa
-   */
-    class Foo{
-        int bar; ///< a "bar" változó leírása.
-        void function(){
-        }
-    ///< a "function" függvény leírása.
-    ///< a "function" függvény leírása új sorba.
-    };
+   `//!  Osztaly cime`
+   `/*!`
+   `Osztaly leirasa`
+   `*/`
+    `class Foo{`
+        `int bar; ///< a "bar" változó leírása.`
+        `void function(){`
+        `}`
+    `///< a "function" függvény leírása.`
+    `///< a "function" függvény leírása új sorba.`
+    `};`
 
 3. Help/support
 - daniel.alex.tobias@gmail.com
